@@ -67,6 +67,8 @@ Natasha Ridenour (regional modelling)
    * Natasha is interested in using high resolution regional models to understand oceanic processes in Canadian waters and how these processes might change in a future climate. Her current work focuses on downscaling river discharge from global climate models.
 Damien Ringeisen (sea ice) 
    * email: damien.ringeisen@ec.gc.ca
+   * `Damien Ringeisen's website`_
+   * `Damien Ringeisen's ORCID`_
 Krysten Rutherford (biogeochemical modelling)
    * email: krysten.rutherford@ec.gc.ca
 Geoff Stanley (global ocean)
@@ -88,7 +90,8 @@ Duo Yang (global ocean)
 .. _Geoff Stanley's GitHub: https://geoffstanley.github.io/
 .. _Geoff Stanley's orcid: https://orcid.org/my-orcid?orcid=0000-0003-4536-8602
 .. _Neil Swart's website: https://swartn.github.io/ 
-
+.. _Damien Ringeisen's website: https://dringeis.github.io
+.. _Damien Ringeisen ORCID: http://orcid.org/0000-0002-8436-6928
 
 
 Papers
