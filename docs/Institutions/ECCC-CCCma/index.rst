@@ -91,7 +91,7 @@ Duo Yang (global ocean)
 .. _Geoff Stanley's orcid: https://orcid.org/my-orcid?orcid=0000-0003-4536-8602
 .. _Neil Swart's website: https://swartn.github.io/ 
 .. _Damien Ringeisen's website: https://dringeis.github.io
-.. _Damien Ringeisen ORCID: http://orcid.org/0000-0002-8436-6928
+.. _Damien Ringeisen's ORCID: http://orcid.org/0000-0002-8436-6928
 
 
 Papers
